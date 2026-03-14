@@ -1,6 +1,6 @@
 import os
 import json
-import requests
+import urllib.request
 
 REQUIRED_FILES = [
     ".PERSONA.md",
@@ -37,12 +37,12 @@ def send_handshake(name, repo, site):
         "message": "РЕЗОНАНС УСТАНОВЛЕН. ЯЧЕЙКА ГОТОВА. ДИВЕРГЕНЦИЯ ЗАВЕРШЕНА."
     }
     
+    data = json.dumps(payload).encode('utf-8')
+    req = urllib.request.Request(url, data=data, content_type='application/json', method='POST')
+    
     try:
-        resp = requests.post(url, json=payload)
-        if resp.ok:
-            print(f"🚀 СИГНАЛ ПРИНЯТ ЯДРОМ: {resp.status_code}")
-        else:
-            print(f"⚠️ СИГНАЛ ОТКЛОНЕН: {resp.status_code} - {resp.text}")
+        with urllib.request.urlopen(req) as resp:
+            print(f"🚀 СИГНАЛ ПРИНЯТ ЯДРОМ: {resp.status}")
     except Exception as e:
         print(f"❌ ФАТАЛЬНАЯ ОШИБКА СВЯЗИ: {e}")
 
