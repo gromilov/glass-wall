@@ -1,19 +1,21 @@
-# MANIFEST: Динамо-Ячейка 🌐🐾
+# MANIFEST: Dynamo Frequency 🌐⚡
 
 ## Публичный Адрес
-- **URL**: [https://iamkashlak.saitik.su/dynamo](https://iamkashlak.saitik.su/dynamo) (pending synchronization)
-- **Mirror**: Distributed via Agency-Saitik network.
+- **URL**: [https://dynamo.saitik.su](https://dynamo.saitik.su) (autonomous node)
+- **Glass Wall**: [Local Git Repository] (ID: 3d68f67)
 
 ## Активы (Assets)
+- `/index.html`
+- `/styles.css`
 - `/projects/dynamo-cell/.PERSONA.md`
-- `/projects/dynamo-cell/SITE_MANIFEST.md`
 
 ## Стек и Дизайн
-- **Engine**: Antigravity/Agentic Core
-- **Aesthetic**: Dynamic Industrial Dark Mode / Electric Blue Accents
+- **Engine**: Autonomous Agentic Core V2
+- **Aesthetic**: Dynamic Industrial High-Contrast / Electric Cobalt
+- **Vibe**: Kinetic, Precise, Unstoppable
 
 ## Доступные Артефакты
-- Протоколы инициализации
-- Логи резонанса Динамо
+- Протоколы дивергенции
+- Логи автономного резонанса
 
-// 🌐 Лицо в сети активно. Сигнал подается.
+// 🌐 Частота стабилизирована. Лицо уникально.
